@@ -20,5 +20,5 @@ repository:
 - `Frontend/` a Typescript/Vue.js frontend for the mod store
 
 <p align="center">
-  <img src="./docs/diagram.png">
+  <img src="/images/diagram.png">
 </p>
