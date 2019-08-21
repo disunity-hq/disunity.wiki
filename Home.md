@@ -2,7 +2,7 @@
 
 <h3 align="center">A fullstack toolchain for modding Unity games.<h3>
 <p align="center">
-  <img style="border-radius: 50px" width="256" height="256" src="/images/logo_512x512.png">
+  <img style="border-radius: 50px" width="256" height="256" src="https://raw.githubusercontent.com/wiki/disunity-hq/disunity/images/logo_512x512.png">
 </p>
 
 ## Project overview
@@ -19,6 +19,4 @@ repository:
 - `Disunity.Store/` an ASP.NET Core site implementing the mod store backend
 - `Frontend/` a Typescript/Vue.js frontend for the mod store
 
-<p align="center">
-  <img src="/images/diagram.png">
-</p>
+[[/images/diagram.png]]
