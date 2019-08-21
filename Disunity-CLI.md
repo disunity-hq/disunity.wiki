@@ -1,4 +1,3 @@
-# Disunity.Cli
 **The CLI is not yet released and as such everything on this page is subject to change**
 
 The command line interface provided by Disunity for managing the mods and profiles via the command line.
