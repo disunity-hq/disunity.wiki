@@ -1,1 +1,1 @@
-[[/images/Disunity.Management-diagram.png]]
+[[[/images/Disunity.Management-diagram.png]]](../images/Disunity.Management-diagram.png)
